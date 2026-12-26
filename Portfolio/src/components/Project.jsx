@@ -62,7 +62,7 @@ const Project = () => {
 
             <figcaption> PersonCrud Management System </figcaption>
             <a 
-            href="https://github.com/chheabunpaor-max/RestaurantCrud.git"
+            href="https://github.com/chheabunpaor-max/DonetReactCrud.git"
             target="_blank"
             rel="noopener noreferrer"
             
