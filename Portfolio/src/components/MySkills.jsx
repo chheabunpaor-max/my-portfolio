@@ -47,62 +47,62 @@ const MySkills = () => {
       <div className="Grid-Container-Skills">
         
         <figure className="Skills-Card">
-            <img src={htmllogo} alt="HTML" width="100" />
+            <img src={htmllogo} alt="HTML" width="50" />
             <figcaption> HTML </figcaption>
         </figure>
 
         <figure className="Skills-Card">
-            <img src={csslogo} alt="CSS"  width="100"/>
+            <img src={csslogo} alt="CSS"  width="50"/>
             <figcaption> CSS </figcaption>
         </figure>
 
         <figure className="Skills-Card">
-            <img src={javascriptlogo} alt="JavaScript" width="130"/>
+            <img src={javascriptlogo} alt="JavaScript" width="60"/>
             <figcaption> JavaScript </figcaption>
         </figure>
 
         <figure className="Skills-Card">
-            <img src={csharplogo} alt="C#" width="150"/>
+            <img src={csharplogo} alt="C#" width="70"/>
             <figcaption> C# </figcaption>
         </figure>
 
         <figure className="Skills-Card">
-            <img src={dotnetlogo} alt="ASP.NET Core"  width="200"/>
+            <img src={dotnetlogo} alt="ASP.NET Core"  width="100"/>
             <figcaption> ASP.NET Core </figcaption>
         </figure>
 
         <figure className="Skills-Card">
-            <img src={reactlogo} alt="React" width="190"/>
+            <img src={reactlogo} alt="React" width="90"/>
             <figcaption> React </figcaption>
         </figure>
 
         <figure className="Skills-Card">
-            <img src={entitylogo} alt="Entity Framework" width="150" />
+            <img src={entitylogo} alt="Entity Framework" width="70" />
             <figcaption> Entity Framework </figcaption>
         </figure>
 
         <figure className="Skills-Card">
-            <img src={sqllogo} alt="SQL Server" width="180" />
+            <img src={sqllogo} alt="SQL Server" width="80" />
             <figcaption> SQl Server</figcaption>
         </figure>
 
         <figure className="Skills-Card">
-            <img src={mysqllogo} alt="MySQL" width={190}/>
+            <img src={mysqllogo} alt="MySQL" width={90}/>
             <figcaption> MySQl </figcaption>
         </figure>
       
         <figure className="Skills-Card">
-            <img src={c} alt="c" width={150}/>
+            <img src={c} alt="c" width={70}/>
             <figcaption> C++ </figcaption>
         </figure>
       
         <figure className="Skills-Card">
-            <img src={javalogo} alt="Java" width={160}/>
+            <img src={javalogo} alt="Java" width={70}/>
             <figcaption> Java </figcaption>
         </figure>
       
         <figure className="Skills-Card">
-            <img src={python} alt="python" width={150}/>
+            <img src={python} alt="python" width={70}/>
             <figcaption> Python </figcaption>
         </figure>
       </div>
