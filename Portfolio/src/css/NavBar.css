@@ -1,0 +1,66 @@
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+}
+.Header{
+    padding-left: 30px;
+    padding-right: 170px;
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background-color: rgb(12, 40, 110);
+    transition: background-color 0.3s ease,
+                backdrop-filter 0.3s ease;
+}
+.Header.scrolled {
+
+    background: rgba(249, 233, 233, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.Container-Navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    color: rgb(247, 247, 249);
+    
+}
+
+.Container-Navbar.scrolled {
+    color: rgb(27, 28, 30);
+}
+
+
+
+
+.Container-Link {
+    display: flex;
+    width: 370px;
+    gap: 40px;
+    align-items: center;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+    
+}
+
+.link {
+    color: white;
+    text-decoration: none;
+    transition: font-size 0.5s ease-in-out , text-decoration 0.5s ease-in-out;
+}
+
+.link:hover {
+    font-size: 20px;
+    text-decoration: underline;
+    
+}
+
+.link.scrolled {
+    color: black;
+}                      

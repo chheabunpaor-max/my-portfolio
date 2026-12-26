@@ -1,0 +1,27 @@
+.MySkills {
+    padding-left: 30px;
+}
+
+.Grid-Container-Skills {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+
+    
+    padding-top: 20px;
+}
+
+.Skills-Card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    height: 200px;
+    padding: 30px;
+    background-color: #c7ccd2;
+    color: white;
+    border-radius: 12px;
+}
