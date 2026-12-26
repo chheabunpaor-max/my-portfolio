@@ -14,10 +14,10 @@ const Home = () => {
         <div className="Container-Header">
 
             
-                <img src={Photo} alt="owner's Photo" />
+            <img src={Photo} alt="owner's Photo" />
             
 
-        <section className="Hero-Description">
+        <div className="Hero-Description">
             <p>
                 Hello, I'm
             </p>
@@ -51,16 +51,16 @@ const Home = () => {
                 </a>
             </div>
             <button>
-                <FaGithub size={30} className="socialicon" />
+                <FaGithub  className="socialicon" />
             </button>
             <button>
-                <FaLinkedin size={30} className="socialicon" />
+                <FaLinkedin  className="socialicon" />
             </button>
             <button>
-                <Mail size={30}className="socialicon" />
+                <Mail className="socialicon" />
             </button>
 
-        </section>
+        </div>
 
         </div>
 

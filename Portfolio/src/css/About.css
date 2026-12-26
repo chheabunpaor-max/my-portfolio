@@ -58,3 +58,69 @@
     
 
 }
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .About-Me {
+        padding: 20px 30px;
+        box-sizing: border-box;
+    }
+
+    .About {
+        gap: 30px;
+    }
+
+    .Description-About {
+        width: 60%;
+        min-width: 0;
+    }
+
+    .Education {
+        width: 40%;
+        min-width: 0;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .About-Me {
+        padding: 20px 16px;
+    }
+
+    .About {
+        flex-direction: column;
+        gap: 25px;
+        width: 100%;
+    }
+
+    .Description-About {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .Education {
+        width: 100%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        gap: 20px;
+    }
+
+    .Educate-Icon {
+        max-width: 100%;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 375px) {
+    .About-Me {
+        padding: 16px 12px;
+    }
+
+    .Education {
+        gap: 16px;
+    }
+}

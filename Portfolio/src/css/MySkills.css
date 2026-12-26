@@ -25,3 +25,61 @@
     color: white;
     border-radius: 12px;
 }
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .MySkills {
+        padding: 0 30px;
+        box-sizing: border-box;
+    }
+
+    .Grid-Container-Skills {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .Skills-Card {
+        box-sizing: border-box;
+        width: 100%;
+        max-width: 200px;
+        height: 160px;
+        padding: 20px;
+        justify-self: center;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .MySkills {
+        padding: 0 16px;
+    }
+
+    .Grid-Container-Skills {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        padding-top: 20px;
+    }
+
+    .Skills-Card {
+        width: 100%;
+        max-width: 160px;
+        height: 140px;
+        padding: 12px;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 375px) {
+    .MySkills {
+        padding: 0 12px;
+    }
+
+    .Grid-Container-Skills {
+        gap: 12px;
+    }
+
+    .Skills-Card {
+        height: 125px;
+        padding: 8px;
+    }
+}

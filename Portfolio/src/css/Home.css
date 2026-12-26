@@ -44,6 +44,7 @@
 .socialicon {
     background-color: transparent;
     color: pink;
+    size: 30px;
     
     
     
@@ -93,4 +94,111 @@
 
 .Download-Button:hover {
     background-color: blue;
+}
+
+
+@media (max-width: 480px) {
+
+    .Container-Header-Page {
+        width: 100%;
+        min-width: 0;
+        min-height: 600px;
+        height: auto;
+        box-sizing: border-box;
+        background-color: rgb(12, 40, 110);
+    }
+
+    .Container-Header {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+
+        width: 100%;
+        height: auto;
+        min-height: 600px;
+        box-sizing: border-box;
+
+        padding: 30px 20px;
+    }
+
+    .Container-Header img {
+        width: 180px;
+        max-width: 80%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .Hero-Description {
+        width: 100%;
+        max-width: 400px;
+        box-sizing: border-box;
+
+        font-size: 28px;
+        color: whitesmoke;
+        text-align: center;
+        align-self: auto;
+        overflow-wrap: break-word;
+    }
+
+    .Hero-Description p span {
+        font-size: 16px;
+        color: rgba(237, 237, 232, 0.765);
+    }
+
+    .Hero-Description div {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+
+        width: 100%;
+        height: auto;
+    }
+
+    .Hero-Description button {
+        margin-top: 10px;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+    }
+
+    .socialicon {
+        background-color: transparent;
+        color: pink;
+        font-size: 23px;
+    }
+
+    .Project-Link,
+    .Download-Button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        box-sizing: border-box;
+        width: 100%;
+        max-width: 280px;
+        min-height: 50px;
+        height: auto;
+
+        padding: 12px;
+        margin: 10px auto 0;
+
+        color: azure;
+        border: 1px solid rgb(248, 246, 246);
+        border-radius: 10px;
+
+        text-decoration-thickness: 2px;
+        text-decoration-color: rgba(168, 160, 160, 0.801);
+        text-underline-offset: 5px;
+
+        transition: background-color 0.5s ease-in-out;
+    }
+
+    .Project-Link:hover,
+    .Download-Button:hover {
+        background-color: blue;
+    }
 }
