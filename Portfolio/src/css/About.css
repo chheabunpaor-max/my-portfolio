@@ -42,6 +42,24 @@
     width: 800px;
 }
 
+.Description-About button {
+    border-style: solid;
+    border-color: rgb(1, 16, 16);
+    border-width: 1px;
+    background-color: white;
+    text-decoration: underline;
+    color: #000;
+
+    transition: background-color 0.5s ease-in-out, border-color 0.5s ease-in-out, color 0.5s ease-in-out;
+
+}
+
+.Description-About button:hover {
+    border-color: aqua;
+    background-color: aqua;
+    color: white;
+}
+
 
 .Education {
     display: flex;
